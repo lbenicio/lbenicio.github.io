@@ -84,7 +84,7 @@ certifications:
 **Contact** (`content/contact/index.md`):
 ```yaml
 email: "hi@lbenicio.dev"
-postUrl: "https://contact.api.lbenicio.dev/contact"
+postUrl: "https://contact.api.4686189.xyz/contact"
 pgpKey: "/static/pgp/public.asc"
 ```
 
